@@ -16,11 +16,9 @@
   <img src="https://img.shields.io/badge/status-delivered%20Dec%202026-2E8B57" alt="Delivered">
 </p>
 
-<p align="center"><a href="#english">🇺🇸 English</a> · <a href="#pt-br">🇧🇷 Português</a></p>
+<p align="center"><a href="#-english">🇺🇸 English</a> · <a href="#-português">🇧🇷 Português</a></p>
 
 ---
-
-<a id="english"></a>
 
 # 🇺🇸 English
 
@@ -164,8 +162,6 @@ The full code, including automatic comparison with the previous period, a pro-ra
 The business case and the database describe a **fictitious pharmacy with fictitious data**, created by **[Xperiun](https://xperiun.com/)** for the Data Challenge of the MBA BI & Analytics 360. They are published here as an educational portfolio piece; rights over the case belong to Xperiun.
 
 ---
-
-<a id="pt-br"></a>
 
 # 🇧🇷 Português
 
