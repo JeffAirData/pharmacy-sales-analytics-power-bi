@@ -296,7 +296,7 @@ O código completo, com a comparação automática com o período anterior, a me
 | Integrante | Papel principal |
 |---|---|
 | **Jefferson Oliveira Melo** · [LinkedIn](https://www.linkedin.com/in/jefferson-omelo) | Estrutura de dados e consultas SQL, conexão ODBC, modelo de dados e medidas DAX |
-| **Matheus Feitosa** | Design de interface no Figma, identidade visual e apresentação executiva |
+| **Matheus Feitosa** · [LinkedIn](https://www.linkedin.com/in/matheus-feitosa-458a34140) | Design de interface no Figma, identidade visual e apresentação executiva |
 | **Jacqueline Silva de Oliveira** | Documentação técnica |
 | Os três | Páginas do relatório |
 
