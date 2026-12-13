@@ -153,7 +153,7 @@ The full code, including automatic comparison with the previous period, a pro-ra
 | Member | Main role |
 |---|---|
 | **Jefferson Oliveira Melo** · [LinkedIn](https://www.linkedin.com/in/jefferson-omelo) | SQL data structure and queries, ODBC connection, data model and DAX measures |
-| **Matheus Feitosa** | UI design in Figma, visual identity and executive presentation |
+| **Matheus Feitosa** · [LinkedIn](https://www.linkedin.com/in/matheus-feitosa-458a34140) | UI design in Figma, visual identity and executive presentation |
 | **Jacqueline Silva de Oliveira** | Technical documentation |
 | All three | Report pages |
 
