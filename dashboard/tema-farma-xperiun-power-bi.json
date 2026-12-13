@@ -1,0 +1,47 @@
+{
+  "name": "Farma Xperiun - Institucional",
+  "dataColors": [
+    "#0B3A44",
+    "#2C7563",
+    "#8EAA9B",
+    "#263B36",
+    "#F7F8F5"
+  ],
+  "background": "#F7F8F5",
+  "foreground": "#263B36",
+  "tableAccent": "#0B3A44",
+  "good": "#2E7D5B",
+  "neutral": "#E6B44A",
+  "bad": "#C94F45",
+  "maximum": "#0B3A44",
+  "center": "#8EAA9B",
+  "minimum": "#F7F8F5",
+  "null": "#D9E1DE",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#263B36",
+      "fontSize": 11
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B3A44",
+      "fontSize": 14
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B3A44",
+      "fontSize": 28
+    },
+    "largeTitle": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B3A44",
+      "fontSize": 28
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#263B36",
+      "fontSize": 12
+    }
+  }
+}
