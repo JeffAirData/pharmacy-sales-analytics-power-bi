@@ -154,7 +154,7 @@ The full code, including automatic comparison with the previous period, a pro-ra
 |---|---|
 | **Jefferson Oliveira Melo** · [LinkedIn](https://www.linkedin.com/in/jefferson-omelo) | SQL data structure and queries, ODBC connection, data model and DAX measures |
 | **Matheus Feitosa** · [LinkedIn](https://www.linkedin.com/in/matheus-feitosa-458a34140) | UI design in Figma, visual identity and executive presentation |
-| **Jacqueline Silva de Oliveira** | Technical documentation |
+| **Jacqueline Silva de Oliveira** · [LinkedIn](https://www.linkedin.com/in/jacqueline-silva-a297a664) | Technical documentation |
 | All three | Report pages |
 
 ## Credits and use
@@ -297,7 +297,7 @@ O código completo, com a comparação automática com o período anterior, a me
 |---|---|
 | **Jefferson Oliveira Melo** · [LinkedIn](https://www.linkedin.com/in/jefferson-omelo) | Estrutura de dados e consultas SQL, conexão ODBC, modelo de dados e medidas DAX |
 | **Matheus Feitosa** · [LinkedIn](https://www.linkedin.com/in/matheus-feitosa-458a34140) | Design de interface no Figma, identidade visual e apresentação executiva |
-| **Jacqueline Silva de Oliveira** | Documentação técnica |
+| **Jacqueline Silva de Oliveira** · [LinkedIn](https://www.linkedin.com/in/jacqueline-silva-a297a664) | Documentação técnica |
 | Os três | Páginas do relatório |
 
 ## Créditos e uso
